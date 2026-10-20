@@ -1,0 +1,6 @@
+{
+  "name": "NovaStation Console",
+  "description": "Console emulador retrô para Super Nintendo, PS1 e PS2 com dashboard moderna estilo macOS e iOS, suporte a controles Bluetooth e USB, jogos demonstrativos e carregador de ROMs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
